@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #66c9ea, #4ba28e);
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.builder-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.builder-controls input,
+.builder-controls select,
+.builder-controls button {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.builder-controls button {
+  background: #6d66ea;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.builder-controls button:hover {
+  background: #5563c1;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form .form-field {
+  margin-bottom: 15px;
+}
+
+form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+#submitFormBtn {
+  padding: 10px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+#submitFormBtn:hover {
+  background: #c2185b;
+}
+
+#formDataOutput {
+  margin-top: 20px;
+  white-space: pre-wrap;
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 10px;
+}

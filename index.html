@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Form Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Form Builder</h1>
+
+    <div class="builder-controls">
+      <select id="fieldType">
+        <option value="text">Text Input</option>
+        <option value="email">Email Input</option>
+        <option value="number">Number Input</option>
+        <option value="textarea">Textarea</option>
+        <option value="checkbox">Checkbox</option>
+      </select>
+      <input type="text" id="fieldLabel" placeholder="Field Label">
+      <button id="addFieldBtn">Add Field</button>
+    </div>
+
+    <form id="dynamicForm">
+      <h2>Generated Form</h2>
+    </form>
+
+    <button id="submitFormBtn">Submit Form</button>
+    <div id="formDataOutput"></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
